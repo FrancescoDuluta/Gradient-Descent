@@ -22,12 +22,14 @@ set(OpenGL_GL_PREFERENCE GLVND)
 find_package(OpenGL REQUIRED)
 find_package(glfw3 3.3 CONFIG REQUIRED)
 
-# Sorgenti: sostituite i nomi con i vostri file .cpp effettivi
 set(SOURCES
     src/main.cpp
-    src/expr_function.cpp
-    src/gradient_descent.cpp
-    src/renderer.cpp
+    src/ExprFunction.cpp
+    src/GradientDescent.cpp
+    src/Renderer.cpp
+    src/Point2D.cpp
+    src/Point3D.cpp
+    src/Types.cpp
 )
 
 add_executable(${PROJECT_NAME} ${SOURCES})

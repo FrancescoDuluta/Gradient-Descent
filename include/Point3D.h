@@ -7,20 +7,10 @@
 struct Point3D {
     Point2D xy;
     double z;
-    bool valid;
+    bool valid; // serve a saltare i triangoli della mesh dove la valutazione fallisce o produce valori non finiti
 
-    Point3D() = default;
-    Point3D(const Point2D& p, double z_val, bool is_valid = true);
-
-    Point3D operator+(const Point3D& other) const;
-    Point3D operator-(const Point3D& other) const;
-    Point3D operator*(double scalar) const;
-    Point3D& operator=(const Point3D& other);
-    bool operator>(const Point3D& other) const;
-    bool operator<(const Point3D& other) const;
-    bool operator==(const Point3D& other) const;
-    
-    double norm() const;
+    Point3D();
+    Point3D(const Point2D &p, double z_val, bool is_valid = true);
 };
 
 #endif

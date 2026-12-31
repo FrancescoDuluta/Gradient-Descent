@@ -1,0 +1,16 @@
+Espressione f(x,y): sin(x) + cos(x)
+Coordinata iniziale x: 1.2            
+Coordinata iniziale y: 0.6
+Larghezza del passo (step size): 0.35
+Tolleranza del gradiente: 0.01
+Numero massimo iterazioni: 50
+x minima del dominio: -3.5
+x massima del dominio: 3.5
+y minima del dominio: -3.5
+y massima del dominio: 3.5
+k: 0    punto p_k: ( 1.200000, 0.600000 )       valore f(p_k): 1.294397 ||grad||: 0.569681
+k: 10   punto p_k: ( 3.892034, 0.600000 )       valore f(p_k): -1.413350        ||grad||: 0.049426
+k: 13   punto p_k: ( 3.922487, 0.600000 )       valore f(p_k): -1.414199        ||grad||: 0.006369
+Convergenza raggiunta!
+Iterazioni eseguite: 13 Punto finale: ( 3.92249, 0.6 )  Valore di f: -1.4142    Norma del gradiente: 0.00636935
+Avviso: il percorso esce dal dominio (o incontra un valore non valido); traiettoria visibile solo in parte.

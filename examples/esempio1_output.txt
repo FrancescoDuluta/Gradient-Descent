@@ -1,0 +1,15 @@
+Espressione f(x,y): x^2 + y^2
+Coordinata iniziale x: 1.7      
+Coordinata iniziale y: -1.45
+Larghezza del passo (step size): 0.18
+Tolleranza del gradiente: 0.01
+Numero massimo iterazioni: 50
+x minima del dominio: -2
+x massima del dominio: 2
+y minima del dominio: -2
+y massima del dominio: 2
+k: 0    punto p_k: ( 1.700000, -1.450000 )      valore f(p_k): 4.992500 ||grad||: 4.468781
+k: 10   punto p_k: ( 0.019600, -0.016717 )      valore f(p_k): 0.000664 ||grad||: 0.051522
+k: 14   punto p_k: ( 0.003288, -0.002805 )      valore f(p_k): 0.000019 ||grad||: 0.008644
+Convergenza raggiunta!
+Iterazioni eseguite: 14 Punto finale: ( 0.00328828, -0.00280471 )       Valore di f: 1.86792e-05        Norma del gradiente: 0.00864388
